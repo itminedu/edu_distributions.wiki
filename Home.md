@@ -1,10 +1,10 @@
 Welcome to the edu_distributions wiki!
-<p align="center">
+
 # ΟΔΗΓΟΣ  ΕΓΚΑΤΑΣΤΑΣΗΣ  ΔΙΑΝΟΜΗΣ
 
 
 # OPEN SOURCE DEVELOPER WORKSTATION
-</p>
+
 
 
 <p align="justify">
