@@ -94,6 +94,7 @@ Welcome to the edu_distributions wiki!
 9.Στο παρακάτω πλαίσιο επιλέγετε **&lt;Συνέχεια&gt;**  χωρίς να δηλώσετε διαμεσολαβητή, εκτός αν απαιτείται στο τοπικό σας δίκτυο
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/9.png"></IMG>
+
 10.Μπορείτε να προσπεράσετε αυτό το πλαίσιο διαλόγου για τα στατιστικά στοιχεία διανομής Debian, επιλέγοντας **&lt;Όχι&gt;**
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/10.png"></IMG>
