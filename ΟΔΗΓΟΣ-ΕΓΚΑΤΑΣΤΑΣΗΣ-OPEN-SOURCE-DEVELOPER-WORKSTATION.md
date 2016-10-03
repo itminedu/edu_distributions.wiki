@@ -98,9 +98,11 @@ Welcome to the edu_distributions wiki!
 10.Μπορείτε να προσπεράσετε αυτό το πλαίσιο διαλόγου για τα στατιστικά στοιχεία διανομής Debian, επιλέγοντας **&lt;Όχι&gt;**
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/10.png"></IMG>
+
 11.Το πλαίσιο διαλόγου που ακολουθεί σας προτρέπει να δώσετε κωδικό (password) σαν root user της mysql. Πατώντας  **&lt; Συνέχεια&gt;** …
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/11.png"></IMG>
+
 12.Πληκτρολογείτε πάλι τον κωδικό που δώσατε για επιβεβαίωση και επιλέγετε **&lt;Συνέχεια&gt;** …
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/12.png"></IMG>
@@ -108,44 +110,58 @@ Welcome to the edu_distributions wiki!
 13.Ως μονάδα για εγκατάσταση φορτωτή εκκίνησης επιλέγουμε την δεύτερη επιλογή όπως φαίνεται στο επόμενο στιγμιότυπο
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/13.png"></IMG>
+
 14.Η εγκατάσταση ολοκληρώνεται στην παρακάτω οθόνη. Αν η σύνδεσή σας δεν είναι ικανοποιητική η εγκατάσταση θα διαρκέσει περισσότερο.
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/14.png"></IMG>
+
 15.Μετά την ολοκλήρωση της εγκατάστασης, ανοίγει η οθόνη εκκίνησης του Debian με username Open Source Developer
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/15.png"></IMG>
+
 16.Την πρώτη φορά για την είσοδό σας στο σύστημα πληκτρολογείται κωδικό (password): xtremesource στο αντίστοιχο πεδίο.
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/16.png"></IMG>
+
 17.Μόλις συνδεθείτε στο σύστημα επιλέγετε «Δραστηριότητες» και «Αρχεία».
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/17.png"></IMG>
+
 18.Ανοίγετε τον «Προσωπικό» φάκελο και κάνετε διπλό κλικ στο αρχείο RunME.desktop για να ενεργοποιηθούν τα εικονίδια των εφαρμογών στην επιφάνεια εργασίας.
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/18.png"></IMG>
+
 19.Στο πλαίσιο διαλόγου που εμφανίζεται επιλέγετε «Εκκίνηση οπωσδήποτε»
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/19.png"></IMG>
+
 20.Στη συνέχεια, από την επιφάνεια εργασίας, κάνετε διπλό κλικ στο αρχείο RunmeBeforeNetbeans για την εγκατάσταση του NetBeans 8.1
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/20.png"></IMG>
+
 21.Η εγκατάσταση του πακέτου ξεκινά. Επιλέγετε <b>Next</b>
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/21.png"></IMG>
+
 22.Τσεκάρετε το κουτάκι : I agree the terms of the license agreement και <b>Next</b>
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/22.png"></IMG>
+
 23.Στις οθόνες που ακολουθούν, δίνετε τη δική σας επιλογή ή πατάτε απλά <b>Next</b>
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/23.png"></IMG>
+
 24.<IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/24.png"></IMG>
+
 25.Στην τελική οθόνη του Summary επιλέγετε <b>Install<b>
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/25.png"></IMG>
+
 26.Αφού ολοκληρωθούν οι εργασίες, με το πλήκτρο <b>Finish</b> ολοκληρώνεται η εγκατάσταση.
 <br>
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/26.png"></IMG>
-26.Μπορείτε να έχετε εύκολη πρόσβαση στις αγαπημένες σας εφαρμογές. Πηγαίνοντας στην επιλογή «Δραστηριότητες» εμφανίζεται στην οθόνη αριστερά ένα πλαίσιο με τα εικονίδια των «Αγαπημένων» σας εφαρμογών. Μπορείτε να προσθέσετε ή να αφαιρέσετε εφαρμογές ως εξής:
+
+27.Μπορείτε να έχετε εύκολη πρόσβαση στις αγαπημένες σας εφαρμογές. Πηγαίνοντας στην επιλογή «Δραστηριότητες» εμφανίζεται στην οθόνη αριστερά ένα πλαίσιο με τα εικονίδια των «Αγαπημένων» σας εφαρμογών. Μπορείτε να προσθέσετε ή να αφαιρέσετε εφαρμογές ως εξής:
 •<b>Προσθήκη</b>
 Στο τέλος του πλαισίου υπάρχει το εικονίδιο με τις τελίτσες. 
 <br>
