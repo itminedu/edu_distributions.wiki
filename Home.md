@@ -82,7 +82,7 @@ Welcome to the edu_distributions wiki!
 
 18. Στη συνέχεια, από την επιφάνεια εργασίας, κάνετε διπλό κλικ στο αρχείο RunmeBeforeNetbeans για την εγκατάσταση του NetBeans 8.1
 
-19. Η εγκατάσταση του πακέτου ξεκινά. Επιλέγετε <b>Next</b?
+19. Η εγκατάσταση του πακέτου ξεκινά. Επιλέγετε <b>Next</b>
 
 20. Τσεκάρετε το κουτάκι : I agree the terms of the license agreement και <b>Next</b>
 
