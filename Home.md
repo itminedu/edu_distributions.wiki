@@ -14,13 +14,17 @@ Welcome to the edu_distributions wiki!
 
 # OPEN SOURCE DEVELOPER WORKSTATION
 
-Η διανομή Open Source Developer Workstation είναι μιαεξειδικευμένη διανομή για προγραμματιστές που παρέχει όλα τα απαραίτητα εργαλεία για ανάπτυξη λογισμικού ανοικτού κώδικα.Tα .iso (32bit, 64bit) της διανομής μπορείτε να τα κατεβάσετε από τους συνδέσμους:
+</p>
+<p align="justify">
+
+Η διανομή Open Source Developer Workstation είναι μια εξειδικευμένη διανομή για προγραμματιστές που παρέχει όλα τα απαραίτητα εργαλεία για ανάπτυξη λογισμικού ανοικτού κώδικα.Tα .iso (32bit, 64bit) της διανομής μπορείτε να τα κατεβάσετε από τους συνδέσμους:
 
 [https://pithos.okeanos.grnet.gr/public/4vK8vraZ6zPIN0u5Oit517](https://pithos.okeanos.grnet.gr/public/4vK8vraZ6zPIN0u5Oit517)για  την  έκδοση των 32bit.
 
   [https://pithos.okeanos.grnet.gr/public/PcO7G419SgRhJBe7SzHh4](https://pithos.okeanos.grnet.gr/public/PcO7G419SgRhJBe7SzHh4)για την έκδοση των 64bit.
 
 Η εγκατάσταση γίνεται μέσα από μια σειρά οθονών επιλογής και πλαισίων διαλόγου. Στο κάτω μέρος κάθε οθόνης εγκατάστασης υπάρχουν οδηγίες για την μετακίνησή σας μέσα σε αυτήν:
+</p>
 
   **&lt;Tab&gt;** για μετακίνηση ανάμεσα στα πεδία επιλογής,
 
