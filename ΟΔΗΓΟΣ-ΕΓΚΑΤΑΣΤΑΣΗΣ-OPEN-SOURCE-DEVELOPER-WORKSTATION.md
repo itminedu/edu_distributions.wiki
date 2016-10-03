@@ -149,9 +149,8 @@ Welcome to the edu_distributions wiki!
 
 23.Στις οθόνες που ακολουθούν, δίνετε τη δική σας επιλογή ή πατάτε απλά <b>Next</b>
 <br>
-24.
-
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/23.png"></IMG>
+24.
 
 <IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/24.png"></IMG>
 
