@@ -40,9 +40,9 @@ Welcome to the edu_distributions wiki!
 Η εγκατάσταση περιγράφεται από τα παρακάτω βήματα ακολουθούμενα από τα αντίστοιχα στιγμιότυπα (screenshots):
 
 1.Στην αρχική οθόνη εγκατάστασης επιλέγουμε Install Open Source Developer System πατώντας <b>Enter</b>.
-<IMG source="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/1.png"></IMG>
+<IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/1.png"></IMG>
 2.Η πρώτη ρύθμιση αφορά στην επιλογή γλώσσας που στην προκειμένη περίπτωση είναι η Ελληνική.
-<IMG source="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/2.png"></IMG>
+<IMG src="http://ostdev.minedu.gov.gr/~pgeorg/assets/wiki/2.png"></IMG>
 
 </p>
 <p align="justify">
