@@ -6,14 +6,14 @@ Tα Edu-Distributions είναι εξειδικευμένες διανομές L
 
 * [Προγραμματιστές](https://github.com/itminedu/edu_distributions/wiki/1.-ΠΡΟΓΡΑΜΜΑΤΙΣΤΕΣ)
 
-* Προσχολική Αγωγή
+* [Προσχολική Αγωγή](https://github.com/itminedu/edu_distributions/wiki/2.-ΠΡΟΣΧΟΛΙΚΗ ΑΓΩΓΗ)
 
-* Δημοτικό
+* [Δημοτικό](https://github.com/itminedu/edu_distributions/wiki/3.-ΔΗΜΟΤΙΚΟ)
 
-* Γυμνάσιο
+* [Γυμνάσιο](https://github.com/itminedu/edu_distributions/wiki/4.-ΓΥΜΝΑΣΙΟ)
 
-* Λύκειο
+* [Λύκειο](https://github.com/itminedu/edu_distributions/wiki/5.-ΛΥΚΕΙΟ)
 
-* Επαγγελματικό Λύκειο
+* [Επαγγελματικό Λύκειο](https://github.com/itminedu/edu_distributions/wiki/6.-ΕΠΑΓΓΕΛΜΑΤΙΚΟ ΛΥΚΕΙΟ)
 
-* Μεταλυκειακή Εκπαίδευση (ΙΕΚ)
+* [Μεταλυκειακή Εκπαίδευση (ΙΕΚ)](https://github.com/itminedu/edu_distributions/wiki/7.-ΜΕΤΑΛΥΚΕΙΑΚΗ ΕΚΠΑΙΔΕΥΣΗ (Ι.Ε.Κ.))
