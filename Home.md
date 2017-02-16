@@ -4,19 +4,19 @@ Tα Edu-Distributions είναι εξειδικευμένες διανομές L
 
 Σ'αυτή τη σελίδα θα βρείτε πληροφορίες για τις διανομές που αφορούν:
 
-* [Προγραμματιστές](https://github.com/itminedu/edu_distributions/wiki/1.-ΠΡΟΓΡΑΜΜΑΤΙΣΤΕΣ)
+* [Προγραμματιστές](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/1.-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91%CE%A4%CE%99%CE%A3%CE%A4%CE%95%CE%A3)
 
-* [Προσχολική Αγωγή](https://github.com/itminedu/edu_distributions/wiki/2.-ΠΡΟΣΧΟΛΙΚΗ ΑΓΩΓΗ)
+* [Προσχολική Αγωγή](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/2.-%CE%A0%CE%A1%CE%9F%CE%A3%CE%A7%CE%9F%CE%9B%CE%99%CE%9A%CE%97-%CE%91%CE%93%CE%A9%CE%93%CE%97)
 
-* [Δημοτικό](https://github.com/itminedu/edu_distributions/wiki/3.-ΔΗΜΟΤΙΚΟ)
+* [Δημοτικό](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/3.-%CE%94%CE%97%CE%9C%CE%9F%CE%A4%CE%99%CE%9A%CE%9F)
 
-* [Γυμνάσιο](https://github.com/itminedu/edu_distributions/wiki/4.-ΓΥΜΝΑΣΙΟ)
+* [Γυμνάσιο](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/4.-%CE%93%CE%A5%CE%9C%CE%9D%CE%91%CE%A3%CE%99%CE%9F)
 
-* [Λύκειο](https://github.com/itminedu/edu_distributions/wiki/5.-ΛΥΚΕΙΟ)
+* [Λύκειο](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/5.-%CE%9B%CE%A5%CE%9A%CE%95%CE%99%CE%9F)
 
-* [Επαγγελματικό Λύκειο](https://github.com/itminedu/edu_distributions/wiki/6.-ΕΠΑΓΓΕΛΜΑΤΙΚΟ ΛΥΚΕΙΟ)
+* [Επαγγελματικό Λύκειο](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/6.-%CE%95%CE%A0%CE%91%CE%93%CE%93%CE%95%CE%9B%CE%9C%CE%91%CE%A4%CE%99%CE%9A%CE%9F-%CE%9B%CE%A5%CE%9A%CE%95%CE%99%CE%9F)
 
-* [Μεταλυκειακή Εκπαίδευση (ΙΕΚ)](https://github.com/itminedu/edu_distributions/wiki/7.-ΜΕΤΑΛΥΚΕΙΑΚΗ ΕΚΠΑΙΔΕΥΣΗ (Ι.Ε.Κ.))
+* [Μεταλυκειακή Εκπαίδευση (ΙΕΚ)](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/7.-%CE%9C%CE%95%CE%A4%CE%91%CE%9B%CE%A5%CE%9A%CE%95%CE%99%CE%91%CE%9A%CE%97-%CE%95%CE%9A%CE%A0%CE%91%CE%99%CE%94%CE%95%CE%A5%CE%A3%CE%97-%28%CE%99.%CE%95.%CE%9A.%29)
 
 Επιπλέον, στο παρακάτω link υπάρχει διαθέσιμο μητρώο με όλα τα προτεινόμενα λογισμικά ανοιχτού κώδικα που έχουν ήδη ή πρόκειται να ενσωματωθούν στις εκπαιδευτικές διανομές
 
