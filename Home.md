@@ -6,8 +6,6 @@ Tα Edu-Distributions είναι εξειδικευμένες διανομές L
 
 Σ'αυτή τη σελίδα θα βρείτε πληροφορίες για τις διανομές που αφορούν εκτενή τεκμηρίωσή τους  μέσω οδηγών εγκατάστασης και βασικής χρήσης τους  αλλά και περιγραφή του εκπαιδευτικού λογισμικού και του λογισμικού εφαρμογών που έχει ενσωματωθεί ανά έκδοση διανομής για την αντίστοιχη εκπαιδευτική βαθμίδα. 
 
-* [Προγραμματιστές](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/1.-%CE%A0%CE%A1%CE%9F%CE%93%CE%A1%CE%91%CE%9C%CE%9C%CE%91%CE%A4%CE%99%CE%A3%CE%A4%CE%95%CE%A3)
-
 * [Προσχολική Αγωγή](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/2.-%CE%A0%CE%A1%CE%9F%CE%A3%CE%A7%CE%9F%CE%9B%CE%99%CE%9A%CE%97-%CE%91%CE%93%CE%A9%CE%93%CE%97)
 
 * [Δημοτικό](https://git.minedu.gov.gr/itminedu/edu_distributions/wikis/3.-%CE%94%CE%97%CE%9C%CE%9F%CE%A4%CE%99%CE%9A%CE%9F)
